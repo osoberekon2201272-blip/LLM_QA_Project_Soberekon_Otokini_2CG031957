@@ -1,0 +1,4 @@
+Name: Soberekon Otokini Elizabeth
+Matric number: 22CG031957
+Live URL of hosted application: https://assignment-lac-alpha-81.vercel.app/
+GitHub repository link: https://github.com/osoberekon2201272-blip/LLM_QA_Project_Soberekon_Otokini_2CG031957/upload/main
